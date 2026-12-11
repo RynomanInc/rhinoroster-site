@@ -392,6 +392,28 @@ h2 {
   max-width: 36rem;
 }
 
+.feature-group-title {
+  margin-top: 2.15rem;
+}
+
+.feature-group + .feature-group .feature-group-title {
+  margin-top: 2.75rem;
+}
+
+.feature-group .feature-list {
+  margin-top: 0.85rem;
+}
+
+.feature-list h4 {
+  margin: 0;
+  font-family: var(--serif);
+  font-weight: 620;
+  font-size: 1.32rem;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  font-variation-settings: "opsz" 36, "SOFT" 20, "WONK" 0, "wght" 620;
+}
+
 .why {
   background: var(--navy);
   color: var(--on-navy);
