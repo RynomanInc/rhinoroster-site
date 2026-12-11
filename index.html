@@ -67,7 +67,7 @@
       <div class="hero-copy">
         <p class="kicker">For home care agency owners</p>
         <h1 id="hero-title">Home care software built by an agency owner, for agency owners.</h1>
-        <p class="lede">Scheduling, caregiver matching, clock-in, payroll, billing, and the notes that start the morning. Built in a working home care office, and coming soon for other agency owners.</p>
+        <p class="lede">Scheduling, open shifts, clock-in, payroll, billing and claims, plus hiring, referrals and a family portal. Built in a working home care office, and coming soon for other agency owners.</p>
 
         <!--
           WAITLIST FORM
@@ -128,49 +128,131 @@
       <div class="features-inner">
         <h2 id="features-title">What it covers</h2>
         <hr class="rule">
-        <p class="section-intro">The pieces our office uses to run a day. Kept general on purpose — this is the work, not a tour of every screen.</p>
-        <ol class="feature-list">
-          <li>
-            <h3><span class="feature-num" aria-hidden="true">01</span> Scheduling</h3>
-            <p>Keep set caregivers on the visits they cover, and schedule fill-ins when a shift needs someone else.</p>
-          </li>
-          <li>
-            <h3><span class="feature-num" aria-hidden="true">02</span> Caregiver matching</h3>
-            <p>Line up caregivers for a visit by drive time and the skills that visit needs.</p>
-          </li>
-          <li>
-            <h3><span class="feature-num" aria-hidden="true">03</span> Open shifts</h3>
-            <p>Put an open shift in front of people who can take it, and text caregivers from the office.</p>
-          </li>
-          <li>
-            <h3><span class="feature-num" aria-hidden="true">04</span> Clock-in</h3>
-            <p>Electronic visit verification (EVV) with a geofenced clock-in, plus a call-in line when the visit isn't done in the app.</p>
-          </li>
-          <li>
-            <h3><span class="feature-num" aria-hidden="true">05</span> Payroll export</h3>
-            <p>Export hours for payroll instead of rebuilding the week by hand.</p>
-          </li>
-          <li>
-            <h3><span class="feature-num" aria-hidden="true">06</span> Client billing</h3>
-            <p>Create client bills from the visits that were completed.</p>
-          </li>
-          <li>
-            <h3><span class="feature-num" aria-hidden="true">07</span> VA Community Care claims</h3>
-            <p>Prepare Veterans Affairs Community Care claims from the visits you delivered.</p>
-          </li>
-          <li>
-            <h3><span class="feature-num" aria-hidden="true">08</span> Long-term care claims</h3>
-            <p>Prepare long-term care insurance claims from the same week of visits.</p>
-          </li>
-          <li>
-            <h3><span class="feature-num" aria-hidden="true">09</span> Morning recap and on-call notes</h3>
-            <p>Start the day with a morning recap, and keep on-call notes in the same place.</p>
-          </li>
-          <li>
-            <h3><span class="feature-num" aria-hidden="true">10</span> Partner referral leave-behinds</h3>
-            <p>Simple leave-behinds for partners who refer families to your agency.</p>
-          </li>
-        </ol>
+        <p class="section-intro">The work our office does every day, from the morning's visits to closing the week. Grouped by the job it does for you.</p>
+        <div class="feature-groups">
+          <section class="feature-group" aria-labelledby="group-run-the-day">
+            <h3 id="group-run-the-day" class="kicker feature-group-title">Run the day</h3>
+            <ul class="feature-list">
+              <li>
+                <h4>Today page</h4>
+                <p>See the day on one page. Cards count the no-shows and the caregivers still clocked in. Once you know a late caregiver is there, one click clocks her in. One click clocks out a caregiver who forgot, at the scheduled end.</p>
+              </li>
+              <li>
+                <h4>Scheduling</h4>
+                <p>Keep set caregivers on the visits they cover, and schedule fill-ins when a shift needs someone else.</p>
+              </li>
+              <li>
+                <h4>Caregiver matching</h4>
+                <p>Line up caregivers for a visit by drive time and the skills that visit needs.</p>
+              </li>
+              <li>
+                <h4>Open shifts</h4>
+                <p>Put an open shift in front of people who can take it, and text caregivers from the office. The "Who to call" list colors each caregiver by where she stands on that shift: green said yes, yellow hasn't answered, red isn't available. "Why isn't ___ here?" tells you why a caregiver isn't on the list, or where she is when she's further down it, with a button to show her.</p>
+              </li>
+              <li>
+                <h4>Clock-in</h4>
+                <p>Electronic visit verification (EVV) with a geofenced clock-in, plus a call-in line when the visit isn't done in the app.</p>
+              </li>
+              <li>
+                <h4>Morning recap and on-call notes</h4>
+                <p>Start the day with a morning recap, and keep on-call notes in the same place.</p>
+              </li>
+              <li>
+                <h4>Client record</h4>
+                <p>A hospice line under the client's name shows which hospice, the number to call and since when. For VA clients, the record shows authorized hours used against hours authorized.</p>
+              </li>
+            </ul>
+          </section>
+          <section class="feature-group" aria-labelledby="group-get-paid">
+            <h3 id="group-get-paid" class="kicker feature-group-title">Get paid</h3>
+            <ul class="feature-list">
+              <li>
+                <h4>Setup check</h4>
+                <p>Before visits happen, a card lists missing payers, rates, payroll IDs and authorizations, with a fix link for each. Fix them now instead of at the end of the week.</p>
+              </li>
+              <li>
+                <h4>Close the week</h4>
+                <p>Needs a look is the one list to work through. "Approve the rest at scheduled time" clears the visits that are fine and leaves the ones that need a person, such as no sign the visit happened, visits well short of schedule, blocked visits, and mileage still to decide.</p>
+              </li>
+              <li>
+                <h4>Payroll export</h4>
+                <p>Export hours for payroll instead of rebuilding the week by hand.</p>
+              </li>
+              <li>
+                <h4>Client billing</h4>
+                <p>Create client bills from the visits that were completed. A private-pay invoice can go to more than one person, such as a family member and a power of attorney. Printed and PDF invoices carry a footer note at the bottom. The Today page shows an overdue invoices card to staff with billing access.</p>
+              </li>
+              <li>
+                <h4>VA Community Care claims</h4>
+                <p>Prepare Veterans Affairs Community Care claims from the visits you delivered. Each VA client's record shows authorized hours used against hours authorized. The setup check flags a missing VA authorization before the visits happen, not after. When you close the week, VA visits that ran well short of schedule are held for a person to look at instead of being approved with the rest.</p>
+              </li>
+              <li>
+                <h4>Long-term care claims</h4>
+                <p>Prepare long-term care insurance claims from the same week of visits.</p>
+              </li>
+            </ul>
+          </section>
+          <section class="feature-group" aria-labelledby="group-keep-caregivers">
+            <h3 id="group-keep-caregivers" class="kicker feature-group-title">Keep caregivers</h3>
+            <ul class="feature-list">
+              <li>
+                <h4>Reliability points</h4>
+                <p>Each caregiver has a reliability score for the last 90 days. Call-offs, no-shows, late arrivals and missed clock-ins take points off. Picking up open shifts and recognition from the office add them back.</p>
+              </li>
+              <li>
+                <h4>Caregiver of the Month</h4>
+                <p>The office picks Caregiver of the Month from a ranked list based on points earned and attendance.</p>
+              </li>
+              <li>
+                <h4>Points and rewards</h4>
+                <p>Caregivers earn points for things like picking up open shifts, on-time clock-ins and a month with no call-offs, and trade them for rewards.</p>
+              </li>
+            </ul>
+          </section>
+          <section class="feature-group" aria-labelledby="group-grow">
+            <h3 id="group-grow" class="kicker feature-group-title">Grow referrals and hiring</h3>
+            <ul class="feature-list">
+              <li>
+                <h4>Leads board</h4>
+                <p>The Leads board holds care inquiries. Job seekers go to hiring. Each card has one button for its next step, from "Reached them" to "Make this a client and start paperwork". Adding a lead records how soon they want care, the address, and whether the person is a veteran, has long-term care insurance, or has a dementia diagnosis.</p>
+              </li>
+              <li>
+                <h4>Referral sources and report</h4>
+                <p>Record how each family heard about you, and who referred them: a partner, an employee or a current client. The Referral report shows, for each referrer, how many people they sent and how many became clients.</p>
+              </li>
+              <li>
+                <h4>Partner referral leave-behinds</h4>
+                <p>Simple leave-behinds for partners who refer families to your agency.</p>
+              </li>
+              <li>
+                <h4>Hiring</h4>
+                <p>See how many days it takes to go from application to first shift, and who is waiting right now on orientation, fingerprinting, background results or a first shift. In Florida, applicants confirm that they received the written Alzheimer's and dementia information, and the hiring checklist ticks that line itself.</p>
+              </li>
+            </ul>
+          </section>
+          <section class="feature-group" aria-labelledby="group-survey">
+            <h3 id="group-survey" class="kicker feature-group-title">Stay survey-ready</h3>
+            <ul class="feature-list">
+              <li>
+                <h4>Personnel file check</h4>
+                <p>One page lists, caregiver by caregiver, what a surveyor would find missing from the Florida hiring checklist, and what is due soon.</p>
+              </li>
+            </ul>
+          </section>
+          <section class="feature-group" aria-labelledby="group-families">
+            <h3 id="group-families" class="kicker feature-group-title">Families and paperwork</h3>
+            <ul class="feature-list">
+              <li>
+                <h4>Family portal calendar</h4>
+                <p>Families see visits colored by status, with a color key: scheduled, caregiver match in progress, completed and cancelled. It prints in color too.</p>
+              </li>
+              <li>
+                <h4>E-signing and start-of-service packet</h4>
+                <p>Families sign the start-of-service paperwork online. The signed copy opens on the page, and the thank-you page shows who still has to sign. From the packet's payment section, the office can send the family a link to set up a card or bank account. Saved accounts show only the last four digits.</p>
+              </li>
+            </ul>
+          </section>
+        </div>
       </div>
     </section>
 
