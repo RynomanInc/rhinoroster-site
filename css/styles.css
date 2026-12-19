@@ -1011,7 +1011,7 @@ h2 {
 }
 
 .walk-form input + label,
-.walk-form select + button {
+.walk-form input[type="text"] + button {
   margin-top: 1rem;
 }
 
