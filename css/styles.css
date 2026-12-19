@@ -300,8 +300,7 @@ h1 {
   color: var(--ink-soft);
 }
 
-.signup input[type="text"],
-.signup select {
+.signup input[type="text"] {
   width: 100%;
   min-height: 3.05rem;
   border: 1px solid #c5d3e0;
@@ -316,18 +315,6 @@ h1 {
 .signup input[type="text"]::placeholder {
   color: #4d647c;
   opacity: 1;
-}
-
-.signup select {
-  cursor: pointer;
-}
-
-.signup select:has(option[value=""]:checked) {
-  color: #4d647c;
-}
-
-.signup select option {
-  color: var(--ink);
 }
 
 .signup-fields {
