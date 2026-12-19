@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rhino Roster — Home care software for agency owners</title>
-  <meta name="description" content="Coming soon: home care software built by an agency owner, for agency owners. Scheduling, caregiver matching, clock-in, payroll, billing, and claims.">
+  <meta name="description" content="Coming soon: home care software set up around your agency. Scheduling, caregiver matching, clock-in, payroll, billing, and claims, built by an agency owner.">
   <meta name="author" content="Rhino Roster">
   <meta name="theme-color" content="#00203c">
   <meta name="color-scheme" content="light">
@@ -59,69 +59,91 @@
     <a class="brand" href="#top">
       <img class="brand-logo" src="/assets/logo-full.png" alt="Rhino Roster" width="600" height="570">
     </a>
-    <p class="coming">Coming soon</p>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#yours">Make it yours</a>
+      <a href="#features-title">What it covers</a>
+      <a href="#safe">Built to stay up</a>
+      <a class="nav-cta" href="#walkthrough">Reserve a walkthrough</a>
+    </nav>
   </header>
 
   <main id="main" tabindex="-1">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="kicker">For home care agency owners</p>
-        <h1 id="hero-title">Home care software built by an agency owner, for agency owners.</h1>
-        <p class="lede">Scheduling, open shifts, clock-in, payroll, billing and claims, plus hiring, referrals and a family portal. Built in a working home care office, and coming soon for other agency owners.</p>
+    <section class="miy-hero" aria-labelledby="hero-title">
+      <div class="miy-hero-inner">
+        <div class="hero-copy">
+          <p class="kicker">Coming soon for home care agency owners</p>
+          <h1 id="hero-title">Home care software that runs your agency your way.</h1>
+          <p class="lede">Most scheduling systems make every agency work the same way. Rhino Roster is set up around your name, your rules and the services you actually offer. Built and run every day in a working home care office.</p>
+          <p class="hero-actions">
+            <a class="btn btn-primary" href="#walkthrough">Reserve a January walkthrough</a>
+            <a class="btn btn-ghost" href="#yours">See how it fits you</a>
+          </p>
+        </div>
 
-        <!--
-          WAITLIST FORM
-          This form works today with no server and no secrets. On submit it opens
-          the visitor's email app, addressed to info@rhinoroster.com.
-
-          To connect Formspree (or any service that accepts a JSON POST with an
-          "email" field):
-          1. Create a form and copy its endpoint.
-             Formspree looks like https://formspree.io/f/xxxxxxxx
-          2. Put that URL in data-endpoint below.
-          3. Redeploy. Leave data-endpoint="" to keep the mailto fallback.
-          If you connect a service, update the privacy note so it names that service.
-        -->
-        <form
-          id="waitlist-form"
-          class="signup"
-          data-endpoint=""
-          action="mailto:info@rhinoroster.com"
-          method="post"
-          enctype="text/plain"
-        >
-          <label for="waitlist-email">Email address <span class="label-hint">(required)</span></label>
-          <div class="signup-row">
-            <input
-              id="waitlist-email"
-              name="email"
-              type="email"
-              autocomplete="email"
-              inputmode="email"
-              spellcheck="false"
-              maxlength="254"
-              required
-              placeholder="name@agency.com"
-              aria-describedby="privacy-note form-status"
-            >
-            <button type="submit">Join the waitlist</button>
+        <div class="miy-panel" id="miy-panel">
+          <p class="miy-panel-title" id="miy-title">Try it: pick an agency and switch services on or off</p>
+          <div class="miy-brands" role="group" aria-labelledby="miy-title">
+            <button type="button" class="miy-brand" data-name="Sunrise Home Care" data-color="#00203c" aria-pressed="true"><span class="miy-dot" style="background:#00203c" aria-hidden="true"></span>Sunrise Home Care</button>
+            <button type="button" class="miy-brand" data-name="Harbor Home Care" data-color="#14532d" aria-pressed="false"><span class="miy-dot" style="background:#14532d" aria-hidden="true"></span>Harbor Home Care</button>
+            <button type="button" class="miy-brand" data-name="Oak Valley Care" data-color="#581c87" aria-pressed="false"><span class="miy-dot" style="background:#581c87" aria-hidden="true"></span>Oak Valley Care</button>
+            <button type="button" class="miy-brand" data-name="Brightside Care" data-color="#9a3412" aria-pressed="false"><span class="miy-dot" style="background:#9a3412" aria-hidden="true"></span>Brightside Care</button>
           </div>
-          <div class="hp" aria-hidden="true">
-            <label for="company-website">Company website</label>
-            <input id="company-website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          <div class="miy-screen">
+            <div class="miy-side" id="miy-side">
+              <p class="miy-agency" id="miy-agency">Sunrise Home Care</p>
+              <ul class="miy-nav" id="miy-nav">
+                <li>Today</li>
+                <li>Schedule</li>
+                <li>Clients</li>
+                <li>Close the week</li>
+                <li data-feat="va">VA claims</li>
+                <li data-feat="ltc" hidden>Long-term care claims</li>
+                <li data-feat="rewards">Caregiver rewards</li>
+                <li data-feat="family">Family portal</li>
+              </ul>
+            </div>
+            <div class="miy-main">
+              <p class="miy-main-head"><strong>Today</strong><span>Sample data</span></p>
+              <ul class="miy-stats">
+                <li><strong>1</strong>No-show</li>
+                <li><strong>2</strong>Open shifts</li>
+                <li><strong>14</strong>Clocked in</li>
+              </ul>
+              <ul class="miy-toggles">
+                <li><span id="t-va">VA claims</span><button type="button" class="miy-switch" role="switch" aria-checked="true" aria-labelledby="t-va" data-feat="va"><span aria-hidden="true"></span></button></li>
+                <li><span id="t-ltc">Long-term care claims</span><button type="button" class="miy-switch" role="switch" aria-checked="false" aria-labelledby="t-ltc" data-feat="ltc"><span aria-hidden="true"></span></button></li>
+                <li><span id="t-rewards">Caregiver rewards</span><button type="button" class="miy-switch" role="switch" aria-checked="true" aria-labelledby="t-rewards" data-feat="rewards"><span aria-hidden="true"></span></button></li>
+                <li><span id="t-family">Family portal</span><button type="button" class="miy-switch" role="switch" aria-checked="true" aria-labelledby="t-family" data-feat="family"><span aria-hidden="true"></span></button></li>
+              </ul>
+            </div>
           </div>
-          <p id="form-status" class="status" role="status" aria-live="polite"></p>
-          <p id="privacy-note" class="privacy">Privacy: we use your email only to tell you about Rhino Roster. We don't sell it or share it. To be removed, email <a href="mailto:info@rhinoroster.com">info@rhinoroster.com</a>.</p>
-          <noscript>
-            <p class="noscript-note">JavaScript is off. Send your email address to <a href="mailto:info@rhinoroster.com?subject=Rhino%20Roster%20waitlist">info@rhinoroster.com</a> and we'll add you to the waitlist.</p>
-          </noscript>
-        </form>
+        </div>
       </div>
+    </section>
 
-      <figure class="seal">
-        <img class="seal-mark" src="/assets/logo-mark.png" alt="" width="360" height="346">
-        <figcaption>Run in our own office</figcaption>
-      </figure>
+    <section class="layers" id="yours" aria-labelledby="layers-title">
+      <div class="layers-inner">
+        <h2 id="layers-title">Make it yours, in three layers</h2>
+        <hr class="rule">
+        <p class="section-intro">We set each layer up with you before your first day, so the system matches how your office already works.</p>
+        <ul class="layer-cards">
+          <li>
+            <p class="layer-num">1. Your brand</p>
+            <h3>Your name on every screen</h3>
+            <p>Agency name, logo, office phone and email sender. Caregivers and families see your agency, not a software company.</p>
+          </li>
+          <li>
+            <p class="layer-num">2. Your rules</p>
+            <h3>Pay, billing and paperwork your way</h3>
+            <p>Pay rules, payers, service codes, your work week and your state's hiring checklist. Configured for you, not forced on you.</p>
+          </li>
+          <li>
+            <p class="layer-num">3. Your services</p>
+            <h3>Only the parts you use</h3>
+            <p>VA claims, long-term care claims, caregiver rewards, family portal, hiring. Switch on what you offer and hide the rest.</p>
+          </li>
+        </ul>
+      </div>
     </section>
 
     <section class="features" aria-labelledby="features-title">
@@ -256,13 +278,108 @@
       </div>
     </section>
 
+    <section class="safe" id="safe" aria-labelledby="safe-title">
+      <div class="safe-inner">
+        <div class="safe-copy">
+          <h2 id="safe-title">Built so care keeps going</h2>
+          <hr class="rule">
+          <p class="section-intro">Your caregivers still have visits when a server has a bad day. We planned for that from the start.</p>
+        </div>
+        <ul class="safe-list">
+          <li>
+            <h3>Clock in with no signal</h3>
+            <p>Caregivers clock in and out even when the server or their signal is down. Phones hold punches for up to 72 hours.</p>
+          </li>
+          <li>
+            <h3>Backups in a second region</h3>
+            <p>Nightly encrypted backups copied to a second region, with restores tested monthly.</p>
+          </li>
+          <li>
+            <h3>A standby database</h3>
+            <p>The database runs with a live standby and can be rewound to any point in the last seven days.</p>
+          </li>
+          <li>
+            <h3>Fast rollbacks</h3>
+            <p>Every release stays on hand, so a bad update is rolled back instead of debugged while you wait.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
     <section class="why" aria-labelledby="why-title">
       <div class="why-inner">
         <h2 id="why-title">Why we built it</h2>
         <hr class="rule">
         <p>We were tired of juggling tools. So we built what our own office needed, and we run on it every day.</p>
         <p>Rhino Roster is that software — the schedule, the texts, the clock-ins, and the claims, in the place our office actually uses.</p>
-        <p class="why-cta"><a href="#waitlist-email">Join the waitlist</a></p>
+        <p class="why-cta"><a href="#walkthrough">Reserve a January walkthrough</a></p>
+      </div>
+    </section>
+
+    <section class="walk" id="walkthrough" aria-labelledby="walk-title">
+      <div class="walk-inner">
+        <div class="walk-copy">
+          <h2 id="walk-title">Founding agencies, a few at a time</h2>
+          <hr class="rule">
+          <p>We bring on a small number of agencies at once and set each one up by hand. Tell us what you run today and we will show you Rhino Roster as your agency.</p>
+        </div>
+
+        <!--
+          WAITLIST FORM
+          This form works today with no server and no secrets. On submit it opens
+          the visitor's email app, addressed to info@rhinoroster.com.
+
+          To connect Formspree (or any service that accepts a JSON POST with
+          "email", "agency" and "software" fields):
+          1. Create a form and copy its endpoint.
+             Formspree looks like https://formspree.io/f/xxxxxxxx
+          2. Put that URL in data-endpoint below.
+          3. Redeploy. Leave data-endpoint="" to keep the mailto fallback.
+          If you connect a service, update the privacy note so it names that service.
+        -->
+        <form
+          id="waitlist-form"
+          class="signup walk-form"
+          data-endpoint=""
+          action="mailto:info@rhinoroster.com"
+          method="post"
+          enctype="text/plain"
+        >
+          <label for="waitlist-email">Email address <span class="label-hint">(required)</span></label>
+          <input
+            id="waitlist-email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            inputmode="email"
+            spellcheck="false"
+            maxlength="254"
+            required
+            placeholder="name@agency.com"
+            aria-describedby="privacy-note form-status"
+          >
+          <label for="waitlist-agency">Agency name <span class="label-hint">(optional)</span></label>
+          <input id="waitlist-agency" name="agency" type="text" autocomplete="organization" maxlength="120">
+          <label for="waitlist-software">Current software <span class="label-hint">(optional)</span></label>
+          <select id="waitlist-software" name="software">
+            <option value="">Choose one</option>
+            <option>AxisCare</option>
+            <option>WellSky</option>
+            <option>Rosemark</option>
+            <option>Paper or spreadsheets</option>
+            <option>Something else</option>
+          </select>
+          <button type="submit">Reserve a January walkthrough</button>
+          <div class="hp" aria-hidden="true">
+            <label for="company-website">Company website</label>
+            <input id="company-website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <p id="form-status" class="status" role="status" aria-live="polite"></p>
+          <p id="privacy-note" class="privacy">Privacy: we use your email only to tell you about Rhino Roster. We don't sell it or share it. To be removed, email <a href="mailto:info@rhinoroster.com">info@rhinoroster.com</a>.</p>
+          <noscript>
+            <p class="noscript-note">JavaScript is off. Send your email address to <a href="mailto:info@rhinoroster.com?subject=Rhino%20Roster%20waitlist">info@rhinoroster.com</a> and we'll add you to the waitlist.</p>
+          </noscript>
+        </form>
       </div>
     </section>
   </main>
@@ -278,5 +395,6 @@
   </footer>
 
   <script src="/js/waitlist.js" defer></script>
+  <script src="/js/makeityours.js" defer></script>
 </body>
 </html>
