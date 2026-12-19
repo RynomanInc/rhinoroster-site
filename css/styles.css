@@ -300,6 +300,46 @@ h1 {
   color: var(--ink-soft);
 }
 
+.signup input[type="text"],
+.signup select {
+  width: 100%;
+  min-height: 3.05rem;
+  border: 1px solid #c5d3e0;
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 8px;
+  padding: 0.7rem 0.9rem;
+  font: inherit;
+  font-size: 1rem;
+}
+
+.signup input[type="text"]::placeholder {
+  color: #4d647c;
+  opacity: 1;
+}
+
+.signup select {
+  cursor: pointer;
+}
+
+.signup select:has(option[value=""]:checked) {
+  color: #4d647c;
+}
+
+.signup select option {
+  color: var(--ink);
+}
+
+.signup-fields {
+  display: grid;
+  gap: 0.95rem;
+}
+
+.signup-fields button {
+  width: 100%;
+  line-height: 1.3;
+}
+
 .seal {
   margin: 0;
   justify-self: center;
