@@ -39,10 +39,6 @@
   form.addEventListener("submit", function (event) {
     var email = emailInput.value.trim().replace(/[\r\n]/g, "");
     var honeypot = form.querySelector("[name='_gotcha']");
-    var agencyInput = document.getElementById("waitlist-agency");
-    var softwareInput = document.getElementById("waitlist-software");
-    var agency = agencyInput ? agencyInput.value.trim().replace(/[\r\n]/g, " ").slice(0, 120) : "";
-    var software = softwareInput ? softwareInput.value : "";
 
     if (honeypot && honeypot.value) {
       event.preventDefault();
@@ -60,11 +56,7 @@
       event.preventDefault();
       var subject = encodeURIComponent("Rhino Roster waitlist");
       var body = encodeURIComponent(
-        "Please add this email to the Rhino Roster waitlist:\n\n" +
-          email +
-          "\n" +
-          (agency ? "Agency: " + agency + "\n" : "") +
-          (software ? "Current software: " + software + "\n" : "")
+        "Please add this email to the Rhino Roster waitlist:\n\n" + email + "\n"
       );
       setStatus(
         "Your email app should open with a note to " +
@@ -88,13 +80,11 @@
         Accept: "application/json",
         "Content-Type": "application/json"
       },
-      body: JSON.stringify({ email: email, agency: agency, software: software })
+      body: JSON.stringify({ email: email })
     })
       .then(function (response) {
         if (!response.ok) throw new Error("Request failed");
         emailInput.value = "";
-        if (agencyInput) agencyInput.value = "";
-        if (softwareInput) softwareInput.value = "";
         setStatus("You're on the list. We'll email you when there's something to show.", false);
       })
       .catch(function () {
